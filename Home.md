@@ -53,5 +53,13 @@ A **clustering model** created for customer segmentation based on behavior and p
 - **Key Features:**  
   - Preprocessing and feature engineering on customer datasets.  
   - Implemented algorithms like K-means and DBSCAN for segmentation.  
-  - Visualization of clusters using dimensionality reduction techniques (e.g., PCA).  
+  - Visualization of clusters using dimensionality reduction techniques ( PCA).  
 - **Impact:** Provided actionable insights for personalized marketing strategies, enhancing customer satisfaction and retention.
+
+![image](https://github.com/user-attachments/assets/8f351781-b325-4495-b5a7-e976a179509a)
+
+
+
+![image](https://github.com/user-attachments/assets/756d4cb2-af1c-401d-a0df-f8752a88e48d)
+
+
